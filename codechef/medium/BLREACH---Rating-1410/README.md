@@ -62,7 +62,7 @@ So, if one of these two holds the ball, they can only throw it back-and-forth, b
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-28T17:32:13.446Z  
+**Submitted:** 2026-11-28T17:35:35.825Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -82,12 +82,15 @@ int main() {
 	                int a;
 	                cin >> a;
 	                
-	                if(a ==1) x = true;
-	                else y = true;
+	                if(a == 1) {
+	                        
+                                if(i % 2 == 0) x = true;
+                                else y = true;
+	                }
 	        }
 	        
-	        if(x && y) cout << "Yes\n";
-	        else cout << "No\n";
+	        if(x && y) cout << "No\n";
+	        else cout << "Yes\n";
 	        
 	        
 	}
