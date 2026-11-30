@@ -58,12 +58,12 @@ int __gcnd(int a, int b)
     {
         if (a % i != 0 && b % i != 0)
         {
-            return i;
+            ans = max(ans, i);
             
         }
     }
 
-    return 0;
+    return ans;
 }
 void solve()
 {
@@ -75,10 +75,7 @@ void solve()
 
     sort(all(v));
 
-    int x = *v.rbegin();
-    int y = *++v.rbegin();
-
-    cout << __gcnd(x,y) << endl;
+    cout << max((__gcnd(v[n-1], v[n-2])), (__gcnd(v[n-1], v[0]))) << endl;
 }
 signed main()
 {
