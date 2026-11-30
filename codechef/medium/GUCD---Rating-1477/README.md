@@ -65,7 +65,7 @@ It can be proved that no other pair of elements in the array has a larger $\text
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T16:08:45.059Z  
+**Submitted:** 2026-11-30T16:09:52.043Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
