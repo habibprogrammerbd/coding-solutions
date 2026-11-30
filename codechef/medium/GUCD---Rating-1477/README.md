@@ -65,7 +65,7 @@ It can be proved that no other pair of elements in the array has a larger $\text
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T16:02:24.293Z  
+**Submitted:** 2026-11-30T16:08:45.059Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -128,12 +128,12 @@ int __gcnd(int a, int b)
     {
         if (a % i != 0 && b % i != 0)
         {
-            ans = max(ans, i);
+            return i;
             
         }
     }
 
-    return ans;
+    return 0;
 }
 void solve()
 {
