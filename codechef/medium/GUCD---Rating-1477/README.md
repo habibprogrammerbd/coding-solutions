@@ -65,7 +65,7 @@ It can be proved that no other pair of elements in the array has a larger $\text
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-11-30T16:20:15.492Z  
+**Submitted:** 2026-11-30T16:21:09.613Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -122,11 +122,18 @@ inline void NO() { cout << "NO\n"; }
 
 int __gcnd(int a, int b)
 {
-    for (int i = max(a, b); i >= 1; i--)
-        if (a % i != 0 && b % i != 0)
-            return i;
+    for (int i = max(a, b); i >= 1; i--){
+            
+        if (a % i != 0 && b % i != 0){
+                return i;
+        }
+              
+    }
+        
+            
     return 0;
 }
+
 void solve()
 {
     int n;
