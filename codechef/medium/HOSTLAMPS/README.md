@@ -63,17 +63,115 @@ In the end, $3$ lamps are on.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-02T14:39:28.131Z  
+**Submitted:** 2026-12-02T14:49:22.567Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
+#include <ext/pb_ds/assoc_container.hpp>
+#include <ext/pb_ds/tree_policy.hpp>
 using namespace std;
+using namespace __gnu_pbds;
 
-int main() {
-	// your code goes here
+// ---------------- Macros ----------------
+#define fast_io                  \
+    ios::sync_with_stdio(false); \
+    cin.tie(nullptr);            \
+    cout.tie(nullptr);
+#define pb push_back
+#define mkp make_pair
+#define all(v) (v).begin(), (v).end()
+#define rall(v) (v).rbegin(), (v).rend()
+#define fi first
+#define se second
+#define sz(x) (int)((x).size())
+#define endl '\n'
+#define fl(i, n) for (int i = 0; i < (n); i++)
+#define fr(i, n) for (int i = (n) - 1; i >= 0; i--)
 
+// ---------------- Typedefs ----------------
+#define int long long
+
+typedef long long ll;
+typedef unsigned long long ull;
+typedef long double ld;
+typedef pair<ll, ll> pll;
+typedef pair<int, int> pii;
+typedef vector<int> vi;
+typedef vector<ll> vll;
+typedef vector<pll> vpll;
+#define vvi vector<vector<int>>
+
+
+// ---------------- Debug (local only) ----------------
+#ifndef ONLINE_JUDGE
+#define debug(x) cerr << #x << " = " << (x) << '\n'
+#else
+#define debug(x)
+#endif
+
+// ---------------- PBDS ----------------
+template <typename T>
+using pbds = tree<T, null_type, less<T>, rb_tree_tag, tree_order_statistics_node_update>;
+
+// -----------------YES and NO-------------
+inline void YES() { cout << "YES\n"; }
+inline void NO() { cout << "NO\n"; }
+
+// ---------------- Solve ----------------
+void solve()
+{
+    int n;
+    cin >> n;
+    
+    vector<bool> tar(n +1,false);
+
+
+
+    for (int i = 1; i <= n; i++)
+    {
+        for (int j = i; j <= n; j += i)
+        {
+            tar[j] = !tar[j];
+        }
+        
+
+        if(tar[i] && i+1 <= n){
+            tar[i+1] = !tar[i+1];
+        }
+    }
+
+
+
+    int ans = 0;
+
+    for (int i = 1; i <= n; i++)
+    {
+        if(tar[i])
+        {
+            ans++;
+        }
+    }
+
+    cout << ans << endl;
+    
+    
 }
 
+signed main()
+{
+    fast_io
+
+    
+    int t;
+    cin >> t;
+    while (t--)
+    {
+       solve();
+    }
+    
+ 
+    return 0;
+}
 ```
 
 ---
