@@ -71,7 +71,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-05T18:04:46.706Z  
+**Submitted:** 2026-12-05T18:05:03.175Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -148,7 +148,7 @@ void solve()
     int ans = count1 - count2;
     int count = 0;
 
-    for (int i = 1; i < n-1; i++)
+    for (int i = 0; i < n; i++)
     {
         if(s[i] == '0') count++;
     }
