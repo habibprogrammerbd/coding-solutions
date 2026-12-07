@@ -64,9 +64,9 @@ The maximum number of products given to any store is max(100000) = 100000.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 64 ms (beats 15.63%)  
-**Memory:** 88.5 MB (beats 10.94%)  
-**Submitted:** 2026-11-18T13:21:56.982Z  
+**Runtime:** 64 ms (beats 16.74%)  
+**Memory:** 88.5 MB (beats 25.17%)  
+**Submitted:** 2026-12-07T16:31:29.237Z  
 
 ```cpp
 class Solution {
