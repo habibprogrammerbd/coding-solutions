@@ -66,7 +66,7 @@ It can be proved that in any rearrangement of $A$, some index will exist that se
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T13:13:56.128Z  
+**Submitted:** 2026-12-07T13:15:42.018Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
