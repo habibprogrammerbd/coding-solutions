@@ -89,7 +89,7 @@ The rider cannot go straight down column $3$. One shortest route is $(1, 3) \to 
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T13:39:05.004Z  
+**Submitted:** 2026-12-07T14:07:18.006Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
