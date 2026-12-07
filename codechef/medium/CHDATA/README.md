@@ -80,14 +80,20 @@ Plan B costs $30 \cdot 10 = 300$ coins, the same as Plan A.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T13:30:23.026Z  
+**Submitted:** 2026-12-07T13:32:31.208Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
 using namespace std;
 
 int main() {
-	// your code goes here
+        int a,b,g;
+        std::cin >> a >> b >> g;
+        
+        
+        int x = g * c;
+        
+        if(x == a) 
 
 }
 
