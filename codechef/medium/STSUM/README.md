@@ -88,7 +88,7 @@ There is a single node and no edges. Its subtree sum is $\mathbf{1}$.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T14:07:58.176Z  
+**Submitted:** 2026-12-07T14:08:04.025Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
