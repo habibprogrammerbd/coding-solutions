@@ -80,7 +80,7 @@ Plan B costs $30 \cdot 10 = 300$ coins, the same as Plan A.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T13:32:31.208Z  
+**Submitted:** 2026-12-07T13:33:10.801Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -93,7 +93,9 @@ int main() {
         
         int x = g * c;
         
-        if(x == a) 
+        if(x == a) cout << "EQUAL\n";
+        else if( x > a) cout << "A\n";
+        else cout << "B\n";
 
 }
 
