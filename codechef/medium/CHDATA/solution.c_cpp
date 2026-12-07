@@ -8,6 +8,8 @@ int main() {
         
         int x = g * c;
         
-        if(x == a) 
+        if(x == a) cout << "EQUAL\n";
+        else if( x > a) cout << "A\n";
+        else cout << "B\n";
 
 }
