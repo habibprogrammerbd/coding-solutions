@@ -2,6 +2,12 @@
 using namespace std;
 
 int main() {
-	// your code goes here
+        int a,b,g;
+        std::cin >> a >> b >> g;
+        
+        
+        int x = g * c;
+        
+        if(x == a) 
 
 }
