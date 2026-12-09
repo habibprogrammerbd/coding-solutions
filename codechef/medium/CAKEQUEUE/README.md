@@ -64,7 +64,7 @@ So the customers leave in the order $2, 4, 1, 3$.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:18:02.578Z  
+**Submitted:** 2026-12-09T15:18:42.435Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -143,33 +143,53 @@ void solve()
     int n;
     cin >> n;
 
-    queue<pair<int, int>> q;
+    // queue<pair<int, int>> q;
 
-    for (int i = 1; i <= n; i++)
+    // for (int i = 1; i <= n; i++)
+    // {
+    //     int x;
+    //     cin >> x;
+
+    //     q.push({x, i});
+    // }
+
+    // while (!q.empty())
+    // {
+    //     auto [val, idx] = q.front();
+    //     q.pop();
+
+    //     val--;
+
+    //     if (val == 0)
+    //     {
+    //         cout << idx << " ";
+    //     }
+    //     else
+    //     {
+    //         q.push({val, idx});
+    //     }
+
+    // }
+
+
+    vector<pair<int,int>> v(n);
+
+    for (int i = 0; i < n; i++)
     {
         int x;
         cin >> x;
-
-        q.push({x, i});
+        v[i] = {x,i+1};
     }
 
-    while (!q.empty())
+
+    sort(all(v));
+
+    for(int i = 0; i < n; i++)
     {
-        auto [val, idx] = q.front();
-        q.pop();
-
-        val--;
-
-        if (val == 0)
-        {
-            cout << idx << " ";
-        }
-        else
-        {
-            q.push({val, idx});
-        }
-
+        cout << v[i].second << " ";
     }
+
+  
 
     cout << endl;
 }
