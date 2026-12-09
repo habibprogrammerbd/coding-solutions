@@ -56,7 +56,7 @@ Output
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-09T15:04:08.931Z  
+**Submitted:** 2026-12-09T15:13:53.164Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
@@ -80,7 +80,10 @@ using namespace __gnu_pbds;
 #define endl '\n'
 #define fl(i, n) for (int i = 0; i < (n); i++)
 #define fr(i, n) for (int i = (n) - 1; i >= 0; i--)
-#define tc int tt; cin >> tt; while (tt--)
+#define tc     \
+    int tt;    \
+    cin >> tt; \
+    while (tt--)
 
 // ---------------- Typedefs ----------------
 #define int long long
@@ -99,15 +102,16 @@ typedef vector<pll> vpll;
 template <typename T>
 void input(vector<T> &v)
 {
-    for (auto &x : v) cin >> x;
+    for (auto &x : v)
+        cin >> x;
 }
 
 template <typename T>
 void output(vector<T> &v)
 {
-    for(auto &x : v) cin >> x;
+    for (auto &x : v)
+        cin >> x;
 }
-
 
 // ---------------- Debug (local only) ----------------
 #ifndef ONLINE_JUDGE
@@ -124,35 +128,73 @@ using pbds = tree<T, null_type, less<T>, rb_tree_tag, tree_order_statistics_node
 inline void YES() { cout << "YES\n"; }
 inline void NO() { cout << "NO\n"; }
 
-
 // ---------------- Solve ----------------
 
 void solve()
 {
     int n;
     cin >> n;
-    vi v(n);
 
-    input(v);
+    // queue<pair<int, int>> q;
 
-    int ans = 0;
-    int mn = *min_element(all(v));
+    // for (int i = 1; i <= n; i++)
+    // {
+    //     int x;
+    //     cin >> x;
+
+    //     q.push({x, i});
+    // }
+
+    // while (!q.empty())
+    // {
+    //     auto [val, idx] = q.front();
+    //     q.pop();
+
+    //     val--;
+
+    //     if (val == 0)
+    //     {
+    //         cout << idx << " ";
+    //     }
+    //     else
+    //     {
+    //         q.push({val, idx});
+    //     }
+
+    // }
+
+
+    vector<pair<int,int>> v(n);
 
     for (int i = 0; i < n; i++)
     {
-        ans+= min(v[i],2*mn);
+        int x;
+        cin >> x;
+        v[i] = {x,i+1};
     }
 
-    cout << ans << endl;
-    
+
+    sort(all(v));
+
+    for(int i = 0; i < n; i++)
+    {
+        cout << v[i].second << " ";
+    }
+
+  
+
+    cout << endl;
 }
 
 signed main()
 {
     fast_io
 
-    tc{solve();}
-   
+        tc
+    {
+        solve();
+    }
+
     return 0;
 }
 ```
