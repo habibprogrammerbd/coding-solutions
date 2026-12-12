@@ -60,9 +60,9 @@ There is no way to replace an element with another integer and not have a 0 in t
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 124.3 MB (beats 59.59%)  
-**Submitted:** 2026-12-12T14:39:01.594Z  
+**Runtime:** 2 ms (beats 80.41%)  
+**Memory:** 124.3 MB (beats 31.02%)  
+**Submitted:** 2026-12-12T14:42:07.376Z  
 
 ```cpp
 class Solution {
@@ -70,10 +70,11 @@ public:
     long long maxProduct(vector<int>& nums) {
         
         long long maxVal_one = INT_MIN, maxVal_two = INT_MIN;
-        long long minVal_one = INT_MAX, minVal_two = INT_MAX;
 
-        for(long long val : nums)
+        for(long long num : nums)
         {
+            long long val = abs(num);
+
             if(val > maxVal_one)
             {
                 maxVal_two = maxVal_one;
@@ -83,28 +84,9 @@ public:
             {
                 maxVal_two = val;
             }
-
-
-            if(val < minVal_one)
-            {
-                minVal_two = minVal_one;
-                minVal_one = val;
-            }
-            else if(val < minVal_two)
-            {
-                minVal_two = val;
-            }
         }
-
-        long long ans_one = maxVal_one * maxVal_two;
-        long long ans_two = minVal_one * minVal_two;
-
-        long long ans_three = -1* (maxVal_one * minVal_two);
-        long long ans_four = -1*(minVal_one * maxVal_two);
-
-        long long ans_five = -1*(maxVal_one * minVal_one);
         
-        return 100000*max({ans_one,ans_two,ans_four,ans_three,ans_five});
+        return 100000* maxVal_one* maxVal_two;
     }
 };
 ```
