@@ -75,7 +75,7 @@ $6$ is the smallest possible loudness.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T14:10:18.588Z  
+**Submitted:** 2026-12-13T10:39:54.578Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
