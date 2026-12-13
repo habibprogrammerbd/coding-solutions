@@ -84,7 +84,7 @@ This time there are $X = 3$ biscuits, so Alice will eat the last one.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T13:25:51.535Z  
+**Submitted:** 2026-12-13T13:25:56.060Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
