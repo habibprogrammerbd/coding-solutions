@@ -44,9 +44,9 @@ Output: 0
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 32.2 MB (beats 5.28%)  
-**Submitted:** 2026-12-13T06:52:10.935Z  
+**Runtime:** 1 ms (beats 33.33%)  
+**Memory:** 32.1 MB (beats 5.28%)  
+**Submitted:** 2026-12-13T06:55:11.400Z  
 
 ```cpp
 class Solution {
@@ -56,7 +56,6 @@ public:
 
         for(int i = 0; i < nums.size(); i++)
         {
-            if(minVal > nums[i]) minVal = nums[i];
             ans+=nums[i]-minVal;
         }
 
