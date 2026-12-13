@@ -81,12 +81,12 @@ This time there are $X = 3$ biscuits, so Alice will eat the last one.
 
 ## Solution
 
-**Language:** c_cpp  
+**Language:** C++  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-13T12:21:49.720Z  
+**Submitted:** 2026-12-13T12:22:04.966Z  
 
-```c_cpp
+```cpp
 #include <bits/stdc++.h>
 using namespace std;
 
