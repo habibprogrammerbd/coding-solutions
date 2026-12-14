@@ -97,7 +97,7 @@ $4+5+9+5=23$
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T14:06:17.303Z  
+**Submitted:** 2026-12-14T14:06:21.058Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
