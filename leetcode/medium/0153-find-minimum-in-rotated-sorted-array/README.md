@@ -59,23 +59,28 @@ Explanation: The original array was [11,13,15,17] and it was rotated 4 times.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 14.2 MB (beats 20.51%)  
-**Submitted:** 2026-12-14T12:09:04.915Z  
+**Runtime:** 0 ms  
+**Memory:** 8.2 MB  
+**Submitted:** 2026-12-14T12:17:42.772Z  
 
 ```cpp
 class Solution {
 public:
     int findMin(vector<int>& nums) {
         
-        int ans = INT_MAX;
+        int left = 0, right = nums.size() -1;
 
-        for(auto val : nums)
+        while(left <= right)
         {
-           ans = min(ans,val);
-        }
+            int mid = left + (right - left)/2;
 
-        return ans;
+            if(nums[mid] > nums[right])
+            {
+                left = mid +1;
+            }
+            else right = mid -1;
+        }
+        return nums[left];
     }
 };
 ```
