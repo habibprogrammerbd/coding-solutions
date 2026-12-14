@@ -1,8 +1,20 @@
 class Solution {
 public:
     int findMin(vector<int>& nums) {
-        sort(nums.begin(),nums.end());
+        set<int> se;
 
-        return nums[0];
+        for(int i = 0; i < nums.size(); i++)
+        {
+            se.insert(nums[i]);
+        }
+
+        int ans = INT_MAX;
+
+        for(auto val : se)
+        {
+           ans = min(ans,val);
+        }
+
+        return ans;
     }
 };
