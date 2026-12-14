@@ -49,29 +49,42 @@ Explanation: The optimal solution is to remove the last three elements and the f
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.3 MB  
-**Submitted:** 2026-12-14T06:51:01.266Z  
+**Runtime:** 5 ms (beats 38.67%)  
+**Memory:** 102.4 MB (beats 54.86%)  
+**Submitted:** 2026-12-14T08:26:30.371Z  
 
 ```cpp
 class Solution {
 public:
     int minOperations(vector<int>& nums, int x) {
-        sort(nums.rbegin(), nums.rend());
-        int count = 0;
+        int total = accumulate(nums.begin(),nums.end(),0);
 
-        for(auto val : nums)
+        int target = total - x;
+
+        if(target < 0) return -1;
+        if(target == 0) return nums.size();
+
+        int sum = 0, len = -1;
+
+        int left = 0;
+
+        for(int right = 0; right < nums.size(); right++)
         {
-            if(x > 0 && val <= x)
+            sum += nums[right];
+
+            while(left <= right && sum > target)
             {
-                x-=val;
-                count++;
+                sum -= nums[left];
+                left++;
             }
 
+            if(target == sum) len = max(len,right - left +1);
         }
-        cout << count;
-        if(x > 0) return -1;
-        else return count;
+
+
+        if(len == -1) return -1;
+        return nums.size() -len;
+       
     }
 };
 ```
