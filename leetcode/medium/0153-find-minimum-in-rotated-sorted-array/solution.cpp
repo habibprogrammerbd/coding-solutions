@@ -2,13 +2,18 @@ class Solution {
 public:
     int findMin(vector<int>& nums) {
         
-        int ans = INT_MAX;
+        int left = 0, right = nums.size() -1;
 
-        for(auto val : nums)
+        while(left <= right)
         {
-           ans = min(ans,val);
-        }
+            int mid = left + (right - left)/2;
 
-        return ans;
+            if(nums[mid] > nums[right])
+            {
+                left = mid +1;
+            }
+            else right = mid -1;
+        }
+        return nums[left];
     }
 };
