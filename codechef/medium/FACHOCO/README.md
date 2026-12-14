@@ -77,7 +77,7 @@ Chef gives the box of $9$ to one child and the boxes of $4$ and $5$ to the other
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-14T13:30:37.046Z  
+**Submitted:** 2026-12-14T13:31:41.066Z  
 
 ```c_cpp
 #include <bits/stdc++.h>
