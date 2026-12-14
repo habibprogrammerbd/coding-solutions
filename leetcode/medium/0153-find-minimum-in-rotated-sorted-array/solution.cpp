@@ -4,7 +4,7 @@ public:
         
         int left = 0, right = nums.size() -1;
 
-        while(left <= right)
+        while(left < right)
         {
             int mid = left + (right - left)/2;
 
@@ -12,7 +12,7 @@ public:
             {
                 left = mid +1;
             }
-            else right = mid -1;
+            else right = mid;
         }
         return nums[left];
     }
