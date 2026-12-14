@@ -50,8 +50,8 @@ Explanation: The optimal solution is to remove the last three elements and the f
 
 **Language:** C++  
 **Runtime:** 0 ms  
-**Memory:** 8.4 MB  
-**Submitted:** 2026-12-14T06:50:38.538Z  
+**Memory:** 8.3 MB  
+**Submitted:** 2026-12-14T06:51:01.266Z  
 
 ```cpp
 class Solution {
@@ -69,7 +69,7 @@ public:
             }
 
         }
-
+        cout << count;
         if(x > 0) return -1;
         else return count;
     }
