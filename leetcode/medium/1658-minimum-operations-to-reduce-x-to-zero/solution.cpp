@@ -1,20 +1,33 @@
 class Solution {
 public:
     int minOperations(vector<int>& nums, int x) {
-        sort(nums.rbegin(), nums.rend());
-        int count = 0;
+        int total = accumulate(nums.begin(),nums.end(),0);
 
-        for(auto val : nums)
+        int target = total - x;
+
+        if(target < 0) return -1;
+        if(target == 0) return nums.size();
+
+        int sum = 0, len = -1;
+
+        int left = 0;
+
+        for(int right = 0; right < nums.size(); right++)
         {
-            if(x > 0 && val <= x)
+            sum += nums[right];
+
+            while(left <= right && sum > target)
             {
-                x-=val;
-                count++;
+                sum -= nums[left];
+                left++;
             }
 
+            if(target == sum) len = max(len,right - left +1);
         }
-        cout << count;
-        if(x > 0) return -1;
-        else return count;
+
+
+        if(len == -1) return -1;
+        return nums.size() -len;
+       
     }
 };
