@@ -59,9 +59,9 @@ Explanation: The original array was [11,13,15,17] and it was rotated 4 times.
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0 ms  
-**Memory:** 8.2 MB  
-**Submitted:** 2026-12-14T12:17:42.772Z  
+**Runtime:** 0 ms (beats 100.00%)  
+**Memory:** 13.9 MB (beats 83.81%)  
+**Submitted:** 2026-12-14T12:22:07.980Z  
 
 ```cpp
 class Solution {
@@ -70,7 +70,7 @@ public:
         
         int left = 0, right = nums.size() -1;
 
-        while(left <= right)
+        while(left < right)
         {
             int mid = left + (right - left)/2;
 
@@ -78,7 +78,7 @@ public:
             {
                 left = mid +1;
             }
-            else right = mid -1;
+            else right = mid;
         }
         return nums[left];
     }
