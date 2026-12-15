@@ -57,9 +57,9 @@ At a speed of 23 bananas per hour, Koko takes 2 hours for the first pile and 1 h
 ## Solution
 
 **Language:** C++  
-**Runtime:** 5 ms (beats 89.50%)  
-**Memory:** 23 MB (beats 50.37%)  
-**Submitted:** 2026-12-15T06:46:02.156Z  
+**Runtime:** 0 ms  
+**Memory:** 8.1 MB  
+**Submitted:** 2026-12-15T06:45:56.593Z  
 
 ```cpp
 class Solution {
